@@ -1,0 +1,7 @@
+# 4K master footage (183 MB) is too large for GitHub. The site uses the compressed files.
+videos/hero.mp4
+.DS_Store
+Thumbs.db
+node_modules/
+.vercel
+Claude outputs/
